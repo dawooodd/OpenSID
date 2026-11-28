@@ -1,3 +1,5 @@
+> 📌 **Catatan Repositori Studi:** Salinan OpenSID ini digunakan sebagai lingkungan riset skema database desa & analitik data wilayah publik oleh Muchammad Nasich. Lihat ringkasan tujuan riset pada [`DOKUMENTASI_RISET_SID.md`](DOKUMENTASI_RISET_SID.md). Seluruh kode inti tetap milik komunitas OpenSID.
+
 <h1 align="center">Selamat datang di OpenSID! 👋</h1>
 
 ![readme-image](https://user-images.githubusercontent.com/46939846/103254436-d5381f80-49b7-11eb-8c2b-99dc4c7de30b.png "OpenSID membantu penanggulangan COVID-19")
